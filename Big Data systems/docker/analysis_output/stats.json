@@ -1,0 +1,37 @@
+{
+  "count_raw_measurements": 3027635,
+  "count_measurements_by_location": 147854,
+  "count_parameter_analysis": 2856682,
+  "count_unhealthy_readings": 478382,
+  "count_location_insights": 3597,
+  "total_records": 6514150,
+  "aqi_distribution": {
+    "Good": 173712,
+    "Moderate": 94760,
+    "Unhealthy for Sensitive Groups": 60737,
+    "Unhealthy": 15147,
+    "Very Unhealthy": 7605,
+    "Hazardous": 16464
+  },
+  "top_pm25_countries": [
+    "Malawi",
+    "United States",
+    "Bangladesh",
+    "India",
+    "Nepal",
+    "Pakistan",
+    "Belgium",
+    "Kyrgyzstan",
+    "Uganda",
+    "Myanmar"
+  ],
+  "unhealthy_by_category": {
+    "Hazardous": 46347,
+    "Very Unhealthy": 23653,
+    "Unhealthy": 78068,
+    "Unhealthy for Sensitive Groups": 319437
+  },
+  "total_countries": 88,
+  "total_stations": 3218,
+  "unknown_locations": 0
+}
